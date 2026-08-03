@@ -18,12 +18,12 @@ body{
     #A8734A,
     #C99763);
     overflow-x:hidden;
-    cursor:url("../cursor/paw.cur"),auto;
+    cursor:url("cur"),auto;
 }
 
 button,
 a{
-    cursor:url("../cursor/pawclick.cur"),pointer;
+    cursor:url("pawclick.cur"),pointer;
 }
 
 img{
@@ -285,7 +285,7 @@ img{
     content:"";
     position:absolute;
     inset:0;
-    background-image:url("../Images/paws.png");
+    background-image:url("paws.png");
     background-size:120px;      
     background-repeat:repeat;
     opacity:.025;             
@@ -430,7 +430,7 @@ img{
     content:"";
     position:absolute;
     inset:0;
-    background:url("../Images/paws.png");
+    background:url("paws.png");
     background-size:120px;
     background-repeat:repeat;
     opacity:.03;
@@ -654,7 +654,7 @@ img{
     content:"";
     position:absolute;
     inset:0;
-    background-image:url("../Images/paws.png");
+    background-image:url("paws.png");
     background-size:130px;
     background-repeat:repeat;
     opacity:.025;
@@ -815,7 +815,7 @@ img{
     content:"";
     position:absolute;
     inset:0;
-    background:url("../Images/paws.png");
+    background:url("paws.png");
     background-size:120px;
     opacity:.03;
 }
